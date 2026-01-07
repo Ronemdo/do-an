@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "206399748506",
+    "project_id": "viet-food-b27e9",
+    "storage_bucket": "viet-food-b27e9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:206399748506:android:e4f7ceeeeec9a4b1eae223",
+        "android_client_info": {
+          "package_name": "com.example.app_chay"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8DWYsnkhXBfnw1DR3VZ_-PKQ90q9qrK8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:206399748506:android:5eb4246f834415e3eae223",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8DWYsnkhXBfnw1DR3VZ_-PKQ90q9qrK8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

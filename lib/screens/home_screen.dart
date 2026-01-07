@@ -11,7 +11,7 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text("Phương Nam", style: TextStyle(fontWeight: FontWeight.bold, color: Color.fromARGB(255, 175, 76, 76))),
+        title: const Text("Nam Chay", style: TextStyle(fontWeight: FontWeight.bold, color: Color.fromARGB(255, 18, 213, 44))),
       ),
       body: FutureBuilder<List<FoodItem>>(
         future: futureFoods,

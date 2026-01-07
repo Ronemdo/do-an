@@ -41,48 +41,49 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: 'AIzaSyDrwroFHqJCv87iU3g5N0uCKIHljZ_7Vp8',
-    appId: '1:35111375046:web:a216bdfefb896fc5dd47c7',
-    messagingSenderId: '35111375046',
-    projectId: 'appchay-28be9',
-    authDomain: 'appchay-28be9.firebaseapp.com',
-    storageBucket: 'appchay-28be9.firebasestorage.app',
-    measurementId: 'G-LGVH3Z1C3R',
+    apiKey: 'AIzaSyAcmopl5Ke6iuvbwdcHpuFmQox2iWIYgbw',
+    appId: '1:206399748506:web:d0c0435305a9c45eeae223',
+    messagingSenderId: '206399748506',
+    projectId: 'viet-food-b27e9',
+    authDomain: 'viet-food-b27e9.firebaseapp.com',
+    storageBucket: 'viet-food-b27e9.firebasestorage.app',
+    measurementId: 'G-1HZ4L62D18',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyBlJMaUEFKC1my0wuAPJ6to69d-c0xptaA',
-    appId: '1:35111375046:android:874a62f847f092a8dd47c7',
-    messagingSenderId: '35111375046',
-    projectId: 'appchay-28be9',
-    storageBucket: 'appchay-28be9.firebasestorage.app',
+    apiKey: 'AIzaSyC8DWYsnkhXBfnw1DR3VZ_-PKQ90q9qrK8',
+    appId: '1:206399748506:android:5eb4246f834415e3eae223',
+    messagingSenderId: '206399748506',
+    projectId: 'viet-food-b27e9',
+    storageBucket: 'viet-food-b27e9.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
-    apiKey: 'AIzaSyBXMv4iCfBp9dy5VETn3YCOCHQzYBGHuYM',
-    appId: '1:35111375046:ios:e6fd32910e93db8fdd47c7',
-    messagingSenderId: '35111375046',
-    projectId: 'appchay-28be9',
-    storageBucket: 'appchay-28be9.firebasestorage.app',
+    apiKey: 'AIzaSyB36H6yx2xzbbVzuHF4j01gOI-73CuCVL8',
+    appId: '1:206399748506:ios:00f9c22827f38aeceae223',
+    messagingSenderId: '206399748506',
+    projectId: 'viet-food-b27e9',
+    storageBucket: 'viet-food-b27e9.firebasestorage.app',
     iosBundleId: 'com.example.flutterApplication1',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
-    apiKey: 'AIzaSyBXMv4iCfBp9dy5VETn3YCOCHQzYBGHuYM',
-    appId: '1:35111375046:ios:e6fd32910e93db8fdd47c7',
-    messagingSenderId: '35111375046',
-    projectId: 'appchay-28be9',
-    storageBucket: 'appchay-28be9.firebasestorage.app',
+    apiKey: 'AIzaSyB36H6yx2xzbbVzuHF4j01gOI-73CuCVL8',
+    appId: '1:206399748506:ios:00f9c22827f38aeceae223',
+    messagingSenderId: '206399748506',
+    projectId: 'viet-food-b27e9',
+    storageBucket: 'viet-food-b27e9.firebasestorage.app',
     iosBundleId: 'com.example.flutterApplication1',
   );
 
   static const FirebaseOptions windows = FirebaseOptions(
-    apiKey: 'AIzaSyDrwroFHqJCv87iU3g5N0uCKIHljZ_7Vp8',
-    appId: '1:35111375046:web:d3e5f34d5098e48cdd47c7',
-    messagingSenderId: '35111375046',
-    projectId: 'appchay-28be9',
-    authDomain: 'appchay-28be9.firebaseapp.com',
-    storageBucket: 'appchay-28be9.firebasestorage.app',
-    measurementId: 'G-27HXNPG08J',
+    apiKey: 'AIzaSyAcmopl5Ke6iuvbwdcHpuFmQox2iWIYgbw',
+    appId: '1:206399748506:web:d6d130438c9d8affeae223',
+    messagingSenderId: '206399748506',
+    projectId: 'viet-food-b27e9',
+    authDomain: 'viet-food-b27e9.firebaseapp.com',
+    storageBucket: 'viet-food-b27e9.firebasestorage.app',
+    measurementId: 'G-0MCBT2JLFW',
   );
+
 }
