@@ -11,7 +11,7 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text("Nam Chay", style: TextStyle(fontWeight: FontWeight.bold, color: Color.fromARGB(255, 18, 213, 44))),
+        title: const Text("Viet Food", style: TextStyle(fontWeight: FontWeight.bold, color: Color.fromARGB(255, 18, 213, 44))),
       ),
       body: FutureBuilder<List<FoodItem>>(
         future: futureFoods,
@@ -31,23 +31,23 @@ class HomeScreen extends StatelessWidget {
               children: [
                 ClipRRect(
                   borderRadius: BorderRadius.circular(15),
-                  child: Image.network("https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1000&q=80", height: 180, width: double.infinity, fit: BoxFit.cover),
+                  child: Image.network("https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=2080&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D", height: 180, width: double.infinity, fit: BoxFit.cover),
                 ),
+                // const SizedBox(height: 20),
+                // const Text("Danh mục phổ biến", style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
+                // const SizedBox(height: 10),
+                // SizedBox(
+                //   height: 40,
+                //   child: ListView(
+                //     scrollDirection: Axis.horizontal,
+                //     children: ["Tất cả", "Cơm", "Món nước", "Lẩu", "Salad", "Khai vị"].map((e) => Padding(
+                //       padding: const EdgeInsets.only(right: 10),
+                //       child: Chip(label: Text(e), backgroundColor: Colors.green[50]),
+                //     )).toList(),
+                //   ),
+                // ),
                 const SizedBox(height: 20),
-                const Text("Danh mục phổ biến", style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
-                const SizedBox(height: 10),
-                SizedBox(
-                  height: 40,
-                  child: ListView(
-                    scrollDirection: Axis.horizontal,
-                    children: ["Tất cả", "Cơm", "Món nước", "Lẩu", "Salad", "Khai vị"].map((e) => Padding(
-                      padding: const EdgeInsets.only(right: 10),
-                      child: Chip(label: Text(e), backgroundColor: Colors.green[50]),
-                    )).toList(),
-                  ),
-                ),
-                const SizedBox(height: 20),
-                const Text("Gợi ý hôm nay", style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
+                const Text("Thực đơn hôm nay", style: TextStyle(fontSize: 18, fontWeight: FontWeight.bold)),
                 const SizedBox(height: 10),
                 GridView.builder(
                   shrinkWrap: true,

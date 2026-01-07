@@ -4,7 +4,7 @@ import '../models/food_model.dart';
 import 'data_store.dart';
 
 class ApiService {
-  static const String apiUrl = "https://695bf2711d8041d5eeb91697.mockapi.io/Foods"; 
+  static const String apiUrl = "https://695dee292556fd22f676c729.mockapi.io/foods"; 
 
   Future<List<FoodItem>> fetchFoodData() async {
     try {
